@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#11110f" />
+    <title>lumaena — Lumină cu trecut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">Piese unicat, recondiționate manual · Livrare în România & Europa <span>—</span> <a href="#contact">Programează o vizită la atelier</a></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="lumaena acasă"><strong>lumæna</strong></a>
+      <nav class="main-nav" aria-label="Navigație principală">
+        <a href="#colectie">Colecția</a><a href="#atelier">Atelierul</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions"><button class="icon-button" id="searchButton" aria-label="Caută produse">⌕</button><button class="bag-button" id="bagButton">Coș <span id="bagCount">0</span></button><button class="menu-button" id="menuButton" aria-label="Deschide meniul">☰</button></div>
+    </header>
+
+    <main id="top">
+      <section class="hero hero-slider section-pad">
+        <div class="hero-copy">
+          <p class="eyebrow">Obiecte cu memorie / lumină nouă</p>
+          <h1>Istoria nu se<br /><em>aruncă.</em> Se aprinde.</h1>
+          <p class="hero-lede">Corpuri de iluminat vintage, recuperate din târguri și transformate în piese funcționale pentru spații care au ceva de spus.</p>
+          <div class="hero-cta"><a class="button button-primary" href="#colectie">Descoperă colecția <span>↘</span></a><a class="text-link" href="#atelier">Povestea atelierului <span>→</span></a></div>
+        </div>
+        <div class="hero-media" aria-label="Colecție de imagini hero lumaena">
+          <div class="hero-slide active"><img src="assets/hero-atelier.png" alt="Lampă vintage suspendată într-un interior întunecat" /></div>
+          <div class="hero-slide"><img src="assets/hero-luce.png" alt="Lampă vintage de masă într-un interior luminos" /></div>
+          <div class="hero-slide"><img src="assets/hero-proces.png" alt="Lampă vintage de perete în atelier" /></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-caption"><span id="heroIndex">01 / 03</span><b id="heroLabel">Forma întâlnește<br />funcția</b></div>
+          <div class="hero-dots" aria-label="Selectează imaginea hero"><button class="hero-dot active" data-slide="0" aria-label="Imaginea 1"></button><button class="hero-dot" data-slide="1" aria-label="Imaginea 2"></button><button class="hero-dot" data-slide="2" aria-label="Imaginea 3"></button></div>
+        </div>
+        <div class="scroll-note"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
+      </section>
+
+      <section class="intro section-pad">
+        <div class="intro-lamp-light" aria-hidden="true"><span></span></div>
+        <div class="section-kicker"><span>01</span><span>De ce există</span></div>
+        <div class="intro-grid"><h2>Unele obiecte nu dispar.<br /><em>Își așteaptă lumina.</em></h2><div class="intro-text"><p>Ne plac urmele timpului: metalul patinat, sticla ușor imperfectă, proporțiile pe care nu le mai vezi în producția de serie.</p><p>Fiecare piesă este găsită, curățată și reimaginată în atelier. Importăm componentele electrice noi din Italia, pentru ca trecutul să poată funcționa impecabil în prezent.</p><a class="text-link" href="#atelier">Intră în culise <span>→</span></a></div></div>
+      </section>
+
+      <section id="colectie" class="collection section-pad">
+        <div class="section-heading"><div><p class="eyebrow">Colecția curentă</p><h2>Unicat, prin definiție.</h2></div><a class="text-link" href="#colectie">Vezi toate piesele <span>→</span></a></div>
+        <div class="filters" role="tablist" aria-label="Filtre colecție"><button class="filter active" data-filter="all">Toate <span>09</span></button><button class="filter" data-filter="suspendate">Suspendate <span>03</span></button><button class="filter" data-filter="masa">Lampă de masă <span>03</span></button><button class="filter" data-filter="perete">Perete <span>03</span></button></div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section id="atelier" class="atelier section-pad"><div class="atelier-visual"><div class="visual-card"><div class="visual-lamp lamp-a"></div><div class="visual-label">BUCUREȘTI<br />RO / 2024</div></div><div class="small-card"><span>material /</span><b>alamă<br />cristal<br />travertin</b></div></div><div class="atelier-copy"><p class="eyebrow">02 / Atelierul</p><h2>Păstrăm ce<br /><em>timpul</em> a făcut rar.</h2><p>În atelier, fiecare obiect este tratat ca o piesă de design, nu ca un simplu corp de iluminat. Curățăm, echilibrăm și păstrăm urmele care îi dau identitate.</p><p>Alama, cristalul, lemnul și textilele sunt reunite cu componente electrice noi, importate din Italia, pentru o lumină care arată bine și funcționează impecabil.</p><a class="button button-outline" href="#contact">Descoperă procesul <span>↗</span></a></div></section>
+
+      <section id="journal" class="journal section-pad"><div class="section-heading"><div><p class="eyebrow">Journal / note de atelier</p><h2>Dincolo de obiect.</h2></div><a class="text-link" href="#journal">Citește journalul <span>→</span></a></div><div class="journal-grid"><article class="journal-card large"><div class="journal-art journal-photo art-patina"><img src="assets/journal-patina.png" alt="Lampă vintage în atelier, în proces de restaurare" /><span class="journal-overline">NOTE / ON PATINA</span><span class="journal-index">01</span></div><p class="article-meta">Proces / 06.08.24</p><h3>De ce nu lustruim timpul</h3><a href="#contact">Citește povestea <span>↗</span></a></article><article class="journal-card"><div class="journal-art journal-photo art-components"><img src="assets/journal-components.png" alt="Componente electrice și cablu textil în atelier" /><span class="journal-overline">THE ITALIAN CONNECTION</span><span class="journal-index">02</span></div><p class="article-meta">Materiale / 21.07.24</p><h3>Componentele care fac diferența</h3><a href="#contact">Citește povestea <span>↗</span></a></article><article class="journal-card"><div class="journal-art journal-photo art-one"><img src="assets/journal-one-of-one.png" alt="Lampă unicat aprinsă într-un interior întunecat" /><span class="journal-overline">ONE / OF / ONE</span><span class="journal-index">03</span></div><p class="article-meta">Colecție / 14.07.24</p><h3>Frumusețea unui singur exemplar</h3><a href="#contact">Citește povestea <span>↗</span></a></article></div></section>
+
+      <section id="contact" class="contact section-pad"><div><p class="eyebrow">03 / Începem o conversație</p><h2>Ai un spațiu<br />care cere <em>lumină?</em></h2></div><form id="contactForm"><label>Nume / companie<input required name="name" placeholder="Cum te putem striga?" /></label><label>Email<input required type="email" name="email" placeholder="email@exemplu.ro" /></label><label>Ce cauți?<select name="interest"><option>O piesă din colecția curentă</option><option>Un corp de iluminat la comandă</option><option>O vizită la atelier</option><option>Colaborare / proiect</option></select></label><button class="button button-primary" type="submit">Trimite mesajul <span>↗</span></button><p class="form-note" id="formNote">Răspundem personal, de obicei în 1–2 zile.</p></form></section>
+    </main>
+      <footer class="site-footer"><a class="brand" href="#top"><strong>lumæna</strong></a><p>Obiecte recuperate. Lumină reimaginată.</p><div class="footer-links"><a href="#colectie">Instagram</a><a href="#contact">Email</a><span>© 2024 lumaena</span></div></footer>
+    <div class="toast" id="toast" role="status"></div>
+    <div class="bag-drawer" id="bagDrawer" aria-hidden="true"><div class="drawer-backdrop"></div><aside class="drawer-panel"><div class="drawer-head"><h2>Coșul tău</h2><button id="closeBag">×</button></div><div id="bagItems" class="bag-items"><p class="empty-bag">Nu ai adăugat încă nicio piesă.</p></div><div class="drawer-foot"><div><span>Total estimat</span><strong id="bagTotal">€ 0</strong></div><button class="button button-primary" id="inquiryButton">Solicită detalii <span>↗</span></button></div></aside></div>
+    <div class="product-modal" id="productModal" aria-hidden="true"><div class="product-modal-backdrop"></div><section class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Închide produsul">×</button><div class="modal-gallery"><div class="modal-image-wrap"><img id="modalImage" src="" alt="" /><button class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Imaginea anterioară">‹</button><button class="gallery-arrow gallery-next" id="galleryNext" aria-label="Imaginea următoare">›</button><span class="gallery-count" id="galleryCount">01 / 01</span></div><div class="modal-thumbs" id="modalThumbs"></div></div><div class="modal-info"><p class="eyebrow" id="modalEyebrow">Piesă unicat / disponibilă acum</p><h2 id="modalTitle">Crystal Brass Pendant</h2><div class="modal-price" id="modalPrice">499 RON</div><p class="modal-story" id="modalStory"></p><div class="modal-specs"><div><span>Tip</span><strong id="modalType"></strong></div><div><span>Materiale</span><strong id="modalMaterials"></strong></div><div><span>Stoc</span><strong>1 exemplar</strong></div><div><span>Stare</span><strong>Recondiționat</strong></div></div><div class="modal-actions"><button class="button button-primary" id="modalAdd">Adaugă în coș <span>↘</span></button><button class="text-link modal-inquiry" id="modalInquiry">Rezervă această piesă <span>↗</span></button></div><p class="modal-note">Toate piesele prezentate sunt unicate și disponibile acum. Stoc: 1 exemplar.</p></div></section></div>
+    <script src="app.js"></script>
+  </body>
+</html>
